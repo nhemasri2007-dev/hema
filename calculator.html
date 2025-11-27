@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basic Calculator</title>
+    <link rel="stylesheet" type="text/css" href="./calculator.css">
+</head>
+<body>
+    <div class="header">
+        CALCULATOR
+    </div>
+
+    <div class="section">
+        <input type="number" id="num1" placeholder="Enter a number" required>
+
+        <select id="operator">
+            <option value="+">+</option>
+            <option value="-">-</option>
+            <option value=""></option>
+            <option value="/">/</option>
+        </select>
+
+        <input type="number" id="num2" placeholder="Enter a number" required>
+        <br>
+        <button class="btn" onclick="calculator()">RESULT</button>
+        <h3 id="result"></h3>
+        <br>
+    </div>
+
+    <div class="footer">
+        &copy; CALCULATOR by 2500030078 - Meghana Naidu
+    </div>
+
+    <script src="./calculator.js"></script>
+</body>
+</html>
